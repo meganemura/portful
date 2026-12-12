@@ -125,3 +125,7 @@ When unset, peco and then fzf are auto-detected, falling back to a plain
 numbered prompt.
 
 If the config file is missing, `portful` prints a sample and exits.
+
+---
+
+[Japanese](README.ja.md)

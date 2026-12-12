@@ -62,3 +62,7 @@ Both tools can switch a client to another worktree while its URL and cookies
 stay unchanged. With portless, run `portless list`, copy the assigned port from
 the 4000-4999 range, then run `portless alias <name> <port> --force`. With
 portful, `portful use` accepts the worktree name and resolves its port internally.
+
+---
+
+[Japanese](README.ja.md)

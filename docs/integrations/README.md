@@ -176,3 +176,7 @@ cookies your client already holds carry over automatically. Whether the
 session they represent stays valid depends on whether the worktrees
 involved share a session store (see the shared-dev-database note under
 Limitations above).
+
+---
+
+[Japanese](README.ja.md)

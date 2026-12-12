@@ -49,3 +49,7 @@ manager for a worktree with no `serve` template. `src/config.ts` merges
 the user-level `config.json` with each repo's own `portful.json` and
 `package.json` key. `docs/portless-alignment.md` records which parts of
 portless's surface this tool adopted, and why `alias` stays unadopted.
+
+---
+
+[Japanese](README.ja.md)

@@ -268,3 +268,7 @@ portful installs neither, so state is the whole of what it owns.
 
 Shows the same thing as `portful --help`; with a command name, shows that
 command's own help (equivalent to `portful <command> --help`).
+
+---
+
+[Japanese](README.ja.md)
